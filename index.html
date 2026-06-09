@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Curry Culture Blog</title>
+    <!-- LINK TO YOUR EXTERNAL CSS FILE -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Container Card Layout (Controlled by style.css) -->
+    <div class="main-container">
+        
+        <!-- Blog Main Banner Header -->
+        <header>
+            <h1><b>THE CURRY CULTURE BLOG</b></h1>
+            <p style="text-align: center; color: #166534; font-style: italic;">Exploring Caribbean Culinary Traditions and Techniques</p>
+        </header>
+
+        <hr>
+
+        <!-- Main Workspace -->
+        <main>
+
+            <!-- THE UNIFIED MAIN POST SECTION -->
+            <article class="main-post-card">
+                <header>
+                    <h2><b>CHICKEN CURRY FROM THE GUYANESE VS CURRY CHICKEN FROM JAMAICA</b></h2>
+                </header>
+                
+                <p style="text-align: center; color: #166534; line-height: 1.6; margin-bottom: 25px;">
+                    Which style of curry reigns supreme? Click on either card option below to instantly pop open the recipe profiles, cooking methods, and country preparation steps! <span style="color: #15803d;">#CurryDebate</span>
+                </p>
+
+                <!-- INTERACTIVE POP-UP SIDE-BY-SIDE SECTION -->
+                <section class="comparison-grid">
+                    
+                    <!-- Left Column: Guyanese Segment -->
+                    <div class="flag-column">
+                        <img src="Guyanese Flag.jpg" alt="Guyanese Flag" class="flag-img">
+                        
+                        <details style="cursor: pointer;">
+                            <summary><b>CHICKEN CURRY</b></summary>
+                            <div class="toggle-content">
+                                <img src="chicken curry.png" alt="Guyanese Chicken Curry Preview" class="recipe-img">
+                                <p><strong>WHAT IT IS:</strong> Features a deep mixture of homemade green seasoning and high-grade garam masala, which is toast-burnt ("bunjal") inside heavy pots before the marinated protein gets added.</p>
+                                <p><strong>Preparation Steps:</strong></p>
+                                <ol style="padding-left: 20px; margin: 5px 0;">
+                                    <li>Blend garlic, onions, scotch bonnet, and broad-leaf thyme.</li>
+                                    <li>Mix curry powder and garam masala with water into a paste slurry.</li>
+                                    <li>Sizzle the wet curry paste down in bubbling hot oil until dark.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </div>
+
+                    <!-- Right Column: Jamaican Segment -->
+                    <div class="flag-column">
+                        <img src="jamaican flag.jpg" alt="Jamaican Flag" class="flag-img">
+                        
+                        <details style="cursor: pointer;">
+                            <summary><b>CURRY CHICKEN</b></summary>
+                            <div class="toggle-content">
+                                <img src="curry chicken.png" alt="Jamaican Curry Chicken Preview" class="recipe-img">
+                                <p><strong>WHAT IT IS:</strong> Characteristically bright yellow, this technique burns raw curry powder dry inside oil, loading up on earthy turmeric base profiles, fresh garden thyme twigs, and pimento whole-grain allspice berries.</p>
+                                <p><strong>Preparation Steps:</strong></p>
+                                <ol style="padding-left: 20px; margin: 5px 0;">
+                                    <li>Coat chicken in spice powders, fresh sliced scallions, and garlic.</li>
+                                    <li>Sauté pure curry powder directly in dry vegetable oil until aromatic.</li>
+                                    <li>Brown meat, drop Irish potatoes, submerge in water, and boil.</li>
+                                </ol>
+                            </div>
+                        </details>
+                    </div>
+
+                </section>
+                
+                <!-- Interaction Buttons Toolbar -->
+                <div class="btn-group">
+                    <a href="post-detail.html"><button type="button" class="btn-like">👍 Like</button></a>
+                    <a href="post-detail.html"><button type="button" class="btn-comment">💬 Comment / Reply</button></a>
+                    <a href="post-detail.html"><button type="button" class="btn-share">🔄 Share</button></a>
+                </div>
+            </article>
+
+            <hr>
+
+            <!-- UNIFORM THREAD COMMENTS SECTION -->
+            <section>
+                <h3>Thread Comments (Replying to Main Post)</h3>
+
+                <!-- Thread Reply Node 1: Alice (CORRECTED: 1 image only) -->
+                <div class="comment-node">
+                    <p><a href="profile-alice.html"><b>ALICE SMITH</b></a>: Team Chicken Curry all the way! The spices hit different.</p>
+                    
+                    <div class="media-attachments">
+                        <img src="chicken curry.png" alt="Chicken Curry Preview" class="attached-img">
+                    </div>
+                    
+                    <details class="reply-toggle">
+                        <summary>reply/comment</summary>
+                        <div class="reply-popdown-box">
+                            <form action="post-detail.html" method="GET">
+                                <textarea placeholder="Type letters, symbols or tags..."></textarea>
+                                <div class="form-controls">
+                                    <label class="custom-file-upload">
+                                        📷 Choose File <input type="file" accept="image/*" class="hidden-file-input">
+                                    </label>
+                                    <button type="submit" class="btn-submit-reply">Submit Reply</button>
+                                </div>
+                            </form>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Thread Reply Node 2: Bob (CORRECTED: 1 image only) -->
+                <div class="comment-node">
+                    <p><a href="profile-bob.html"><b>BOB MARLEY</b></a>: Curry Chicken with white rice is the elite combination.</p>
+                    
+                    <div class="media-attachments">
+                        <img src="curry chicken.png" alt="Curry Chicken Preview" class="attached-img">
+                    </div>
+                    
+                    <details class="reply-toggle">
+                        <summary>reply/comment</summary>
+                        <div class="reply-popdown-box">
+                            <form action="post-detail.html" method="GET">
+                                <textarea placeholder="Type letters, symbols or tags...">#BOB MARLEY </textarea>
+                                <div class="form-controls">
+                                    <label class="custom-file-upload">
+                                        📷 Choose File <input type="file" accept="image/*" class="hidden-file-input">
+                                    </label>
+                                    <button type="submit" class="btn-submit-reply">Submit Reply</button>
+                                </div>
+                            </form>
+                        </div>
+                    </details>
+                </div>
+
+                <!-- Thread Reply Node 3: Charlie (STAYS UNCHANGED: Both images side-by-side) -->
+                <div class="comment-node">
+                    <p><a href="profile-charlie.html"><b>CHARLIE BROWN</b></a>: Both are amazing, but the cooking techniques are completely unique!</p>
+                    
+                    <div class="media-attachments">
+                        <img src="chicken curry.png" alt="Chicken Curry Preview" class="attached-img">
+                        <img src="curry chicken.png" alt="Curry Chicken Preview" class="attached-img">
+                    </div>
+                    
+                    <details class="reply-toggle">
+                        <summary>reply/comment</summary>
+                        <div class="reply-popdown-box">
+                            <form action="post-detail.html" method="GET">
+                                <textarea placeholder="Type letters, symbols or tags...">#CHARLIE BROWN </textarea>
+                                <div class="form-controls">
+                                    <label class="custom-file-upload">
+                                        📷 Choose File <input type="file" accept="image/*" class="hidden-file-input">
+                                    </label>
+                                    <button type="submit" class="btn-submit-reply">Submit Reply</button>
+                                </div>
+                            </form>
+                        </div>
+                    </details>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>

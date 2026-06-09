@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<link rel="stylesheet" href="style.css">
+    <title>Interact with Post</title>
+</head>
+<body style="background-color: #e6f7ed; margin: 0; padding: 20px; font-family: sans-serif;">
+
+    <div style="max-width: 600px; margin: 0 auto; background-color: #ffffff; padding: 25px; border-radius: 8px; border: 2px solid #a3e635;">
+        <header>
+            <h1 style="color: #14532d;"><b>INTERACT WITH POST LAYOUT</b></h1>
+            <p><a href="index.html" style="color: #16a34a; text-decoration: none; font-weight: bold;">⬅ Back to Main Feed</a></p>
+        </header>
+        <hr style="border: 0; border-top: 1px solid #bbf7d0; margin: 20px 0;">
+        
+        <main>
+            <form action="#" method="POST">
+                <!-- REMOVED: Legend block completely cleared from the fieldset -->
+                <fieldset style="border: 1px solid #bbf7d0; padding: 20px; border-radius: 6px; background-color: #f0fdf4;">
+                    <p><label style="color: #166534;"><input type="checkbox"> 👍 Like this master topic post</label></p>
+                    <p>
+                        <label style="color: #166534; font-weight: bold;">Type Your Comment (Supports symbols, letters and hashtags):</label><br>
+                        <textarea rows="5" cols="40" placeholder="Write reactions here..." style="width: 95%; margin-top: 5px; padding: 6px; border-radius: 4px; border: 1px solid #cbd5e1;"></textarea>
+                    </p>
+                    <p>
+                        <label style="color: #166534; font-weight: bold;">Upload custom imagery file attachment:</label><br>
+                        <label style="background-color: #cbd5e1; padding: 6px 12px; font-size: 13px; border-radius: 4px; cursor: pointer; display: inline-block; margin-top: 5px; border: 1px solid #94a3b8;">
+                            📎 Select Media File <input type="file" name="attachment" style="display: none;">
+                        </label>
+                    </p>
+                    <p><button type="submit" style="padding: 8px 20px; background-color: #22c55e; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold;">Submit Reaction</button></p>
+                </fieldset>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

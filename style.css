@@ -1,0 +1,233 @@
+/* Global Reset and Light Green Background effect */
+body {
+    background-color: #e6f7ed;
+    margin: 0;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+/* Main Blog Feed Container Card Layout */
+.main-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 2px solid #a3e635;
+}
+
+/* Individual Profile Directory Containers */
+.profile-container {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid #a3e635;
+}
+
+/* Typography Headers */
+h1 {
+    text-align: center;
+    color: #14532d;
+    font-size: 2.3rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #14532d;
+    margin-top: 0;
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+h3 {
+    color: #14532d;
+    margin-bottom: 20px;
+}
+
+/* Layout dividers */
+hr {
+    border: 0;
+    border-top: 2px solid #bbf7d0;
+    margin: 20px 0;
+}
+
+/* Main Post Semantic Block wrapper */
+.main-post-card {
+    background-color: #f0fdf4;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #bbf7d0;
+    margin-bottom: 35px;
+}
+
+/* Side-by-Side Grid Panels for Flags and Details Toggles */
+.comparison-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.flag-column {
+    flex: 1;
+    padding: 15px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #bbf7d0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.flag-img {
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+    border: 1px solid #cbd5e1;
+    display: block;
+    margin: 0 auto 10px auto;
+}
+
+/* Click-to-reveal Toggles Drop-down menu summary styles */
+summary {
+    font-size: 16px;
+    color: #14532d;
+    font-weight: bold;
+    text-align: center;
+    list-style: none;
+    padding: 5px;
+    background: #dcfce7;
+    border-radius: 4px;
+}
+
+.toggle-content {
+    margin-top: 15px;
+    text-align: left;
+    font-size: 14px;
+    border-top: 1px dashed #bbf7d0;
+    padding-top: 10px;
+}
+
+.recipe-img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+/* Interaction Button Elements Toolbar */
+.btn-group {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+button {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+
+.btn-like { background-color: #22c55e; }
+.btn-comment { background-color: #475569; }
+.btn-share { background-color: #64748b; }
+
+/* Facebook-style thread blocks */
+.comment-node {
+    background-color: #f0fdf4;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #bbf7d0;
+    margin-bottom: 25px;
+}
+
+.comment-node a {
+    color: #16a34a;
+    text-decoration: none;
+}
+
+/* Side-by-side attached post media formatting matrix */
+.media-attachments {
+    display: flex;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.attached-img {
+    width: 120px;
+    height: auto;
+    border-radius: 4px;
+    border: 1px solid #bbf7d0;
+}
+
+/* Hidden File Selector Interface configurations */
+.reply-toggle {
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.reply-toggle summary {
+    font-size: 12px;
+    background: #e2e8f0;
+    color: #334155;
+    border: 1px solid #cbd5e1;
+}
+
+.reply-popdown-box {
+    margin-top: 10px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    cursor: default;
+}
+
+.reply-popdown-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.reply-popdown-box textarea {
+    width: 95%;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #cbd5e1;
+    font-family: sans-serif;
+    resize: none;
+}
+
+.form-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* Clean Custom Image Selector button (strips default string text) */
+.custom-file-upload {
+    background-color: #cbd5e1;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
+    color: #334155;
+    font-weight: bold;
+}
+
+.hidden-file-input {
+    display: none !important;
+}
+
+.btn-submit-reply {
+    font-size: 12px;
+    padding: 4px 12px;
+    background-color: #22c55e;
+    cursor: pointer;
+}
+
